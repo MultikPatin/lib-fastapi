@@ -1,0 +1,28 @@
+include:
+  - project: 'main/template/common_gitlab_ci'
+    ref: main
+    file:
+     - 'uv/project-verify.yml'
+     - 'uv/ruff-check.yml'
+     - 'uv/ruff-format.yml'
+     - 'uv/mypy.yml'
+     - 'uv/package.yml'
+     - 'commitizen/commitizen.yaml'
+
+variables:
+  UV_VERSION: "0.9.12"
+
+stages:
+  - prepares
+  - static-analysis
+  - auto-bump
+  - promote
+
+promote:
+  extends: .promote-template
+
+main-bump:
+  extends: .auto-bump-main
+
+dev-bump:
+  extends: .auto-bump-dev
