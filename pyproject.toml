@@ -1,0 +1,52 @@
+[project]
+name = "abgroup-fastapi"
+dynamic = ["version"]
+description = "The Fast API helpers library"
+readme = "README.md"
+authors = [
+    { name = "Dmitry Patin", email = "dmitry.patin@abgroup.tech" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.12"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+
+dependencies = [
+    "abgroup-core==0.3.6",
+]
+
+
+[dependency-groups]
+build = [
+    "hatch-vcs==0.5.*",
+    "hatchling==1.28.*",
+]
+dev = [
+    "mypy==1.19.*",
+    "ruff==0.14.*",
+]
+git = [
+    "commitizen==4.10.*",
+    "pre-commit==4.5.*",
+]
+#test = [
+#    "pytest",
+#    "pytest-cov",
+#]
+
+
+[[tool.uv.index]]
+name = "abgroup-dependencies"
+url = "https://nexus.abgroup.tech/repository/abgroup-pypi-group/simple"
+
+
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
