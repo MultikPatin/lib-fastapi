@@ -1,6 +1,5 @@
+from abgroup_core.custom_types import AnyDict
 from pydantic import BaseModel, Field
-
-from common.core.custom_types import AnyDict
 
 
 class OptionsSchema(BaseModel):

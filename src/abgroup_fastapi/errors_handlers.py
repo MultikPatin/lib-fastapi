@@ -1,13 +1,12 @@
 from typing import TYPE_CHECKING
 
-from fastapi import status
-from fastapi.responses import ORJSONResponse, Response
-
-from common.core.exceptions import (
+from abgroup_core.exceptions import (
     BusinessLogicError,
     LockedOperationError,
     NoContentError,
 )
+from fastapi import status
+from fastapi.responses import ORJSONResponse, Response
 
 if TYPE_CHECKING:
     from fastapi import FastAPI, Request

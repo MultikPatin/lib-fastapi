@@ -1,9 +1,6 @@
 from typing import Any
 
-from fastapi import Path, Query
-from pydantic import Field
-
-from common.core.constants import (
+from abgroup_core.constants import (
     ID_BSON_DESCRIPTION,
     ID_BSON_EXAMPLE,
     ID_BSON_EXAMPLES,
@@ -25,7 +22,9 @@ from common.core.constants import (
     ID_UUID4_PATTERN,
     ID_UUID4_TITLE,
 )
-from common.core.enums import IDTypesEnum
+from abgroup_core.enums import IDTypesEnum
+from fastapi import Path, Query
+from pydantic import Field
 
 
 def _dispatch_params(id_type: IDTypesEnum) -> dict[str, Any]:

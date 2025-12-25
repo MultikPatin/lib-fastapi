@@ -1,16 +1,15 @@
 from typing import TYPE_CHECKING
 
+from abgroup_core.constants import (
+    API_DEFAULT_ROOT_PATH,
+    API_HEADER_PROCESS_TIME,
+)
+from abgroup_core.enums import URLEnum
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import ORJSONResponse
 from starlette.types import Lifespan
-
-from common.core.constants import (
-    API_DEFAULT_ROOT_PATH,
-    API_HEADER_PROCESS_TIME,
-)
-from common.core.enums import URLEnum
 
 from .base import MBaseApp, VBaseApp
 from .errors_handlers import register_errors_handlers
@@ -18,7 +17,7 @@ from .middlewares import ProcessTimeHeaderMiddleware
 from .static_docs import register as register_static_docs
 
 if TYPE_CHECKING:
-    from common.core.protocols import VAppProtocol
+    from abgroup_core.protocols import VAppProtocol
 
     from .settings import MSettings, VSettings
 

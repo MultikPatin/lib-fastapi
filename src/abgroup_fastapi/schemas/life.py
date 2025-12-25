@@ -1,10 +1,9 @@
-from pydantic import BaseModel, Field
-
-from common.core.enums import (
+from abgroup_core.enums import (
     CreateUpdateEnum,
     LifeActionTimeSortEnum,
     LifeStatusEnum,
 )
+from pydantic import BaseModel, Field
 
 
 class LifeStatusOrNoneSchema(BaseModel):

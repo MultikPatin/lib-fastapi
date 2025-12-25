@@ -1,12 +1,11 @@
-from pydantic import Field
-from pydantic_settings import BaseSettings
-
-from common.core.constants import (
+from abgroup_core.constants import (
     API_DEFAULT_DESCRIPTION,
     API_DEFAULT_TITLE,
     DEFAULT_MAIN_API_ENV_PREFIX,
 )
-from common.core.settings import set_model_config
+from abgroup_core.settings import set_model_config
+from pydantic import Field
+from pydantic_settings import BaseSettings
 
 
 class MSettings(BaseSettings):

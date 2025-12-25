@@ -1,6 +1,4 @@
-from pydantic import BaseModel, Field
-
-from common.core.constants import (
+from abgroup_core.constants import (
     ID_BSON_DESCRIPTION,
     ID_BSON_EXAMPLES,
     ID_BSON_MAX_LENGTH,
@@ -19,6 +17,7 @@ from common.core.constants import (
     ID_UUID4_PATTERN,
     ID_UUID4_TITLE,
 )
+from pydantic import BaseModel, Field
 
 
 class BsonIDSchema(BaseModel):

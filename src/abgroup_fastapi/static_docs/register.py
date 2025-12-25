@@ -1,13 +1,12 @@
 from pathlib import Path
 from typing import TYPE_CHECKING
 
+from abgroup_core.enums import URLEnum
 from fastapi.openapi.docs import (
     get_swagger_ui_html,
     get_swagger_ui_oauth2_redirect_html,
 )
 from fastapi.staticfiles import StaticFiles
-
-from common.core.enums import URLEnum
 
 if TYPE_CHECKING:
     from fastapi import FastAPI
