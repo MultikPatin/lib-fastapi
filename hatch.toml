@@ -1,0 +1,21 @@
+[build]
+exclude = [
+    "tests/",
+    "docs/",
+    ".github/",
+    ".gitignore",
+    ".idea/",
+    ".vscode/",
+    "*.swp",
+    "DEV_TOOLS.md",
+    ".pre-commit-config.yaml",
+    "uv.lock",
+    "ruff.toml",
+    "mypy.ini",
+    "publish.sh",
+    ".env.example",
+    ".cz.toml",
+]
+
+[version]
+source = "vcs"

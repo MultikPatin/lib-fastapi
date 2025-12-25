@@ -1,0 +1,34 @@
+[tool.commitizen]
+name = "cz_conventional_commits"
+version = "0.0.1"
+version_files = [
+    "VERSION",
+]
+tag_format = "v$major.$minor.$patch$prerelease"
+update_changelog_on_bump = false
+annotated_tag = false
+gpg_sign = false
+bump_message = "bump: release $current_version → $new_version [skip-ci]"
+prerelease_offset = 1
+changelog_merge_prerelease = true
+
+[tool.commitizen.changelog]
+filename = "CHANGELOG.md"
+sections = [
+    "BREAKING CHANGES",
+    "feat",
+    "fix",
+    "refactor",
+    "perf",
+    "docs",
+    "test",
+    "build",
+    "ci",
+    "chore"
+]
+incremental = true
+
+[tool.commitizen.cz_conventional_commits]
+major_version_zero = true
+parse_scope = true
+parse_issues = true
